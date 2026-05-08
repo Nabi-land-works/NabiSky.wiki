@@ -12,23 +12,25 @@ These commands are for personal sky settings.
 
 | Command | Arguments | Permission | Description |
 | :--- | :--- | :--- | :--- |
-| `/sky on` | `[player]` | `sky.use` | Enables your night sky. (밤하늘 활성화) |
-| `/sky off` | `[player]` | `sky.use` | Disables your night sky. (밤하늘 비활성화) |
-| `/sky toggle` | `<type> [player]` | `sky.use` | Toggles specific elements (Stars, Moon, etc). (특정 요소 토글) |
-| `/sky target set` | `<x> <z> [player]` | `sky.target` | Sets the compass star destination. (나침반 별 목적지 설정) |
+| `/sky menu` | - | `nabi.sky.menu` | Opens the settings GUI. (설정 GUI 열기) |
+| `/sky on` | `[player]` | `nabi.sky.use` | Enables the night sky. (밤하늘 활성화) |
+| `/sky off` | `[player]` | `nabi.sky.use` | Disables the night sky. (밤하늘 비활성화) |
+| `/sky toggle` | `<type> [player]` | `nabi.sky.use` | Toggles specific elements. (특정 요소 토글) |
+| `/sky target set` | `<x> <z> [player]` | `nabi.sky.target` | Sets the compass destination. (나침반 별 목적지 설정) |
 
-*   **Tip**: In `target set`, you can use `~` for relative coordinates. 
-    *   Example: `/sky target set ~100 ~-50` (Moves target 100 blocks X and -50 blocks Z from your current position).
+*   **Tip**: Admins can use `[player]` to change settings for others. Regular users can only use these for themselves.
+    *   관리자는 `[player]` 인자를 넣어 타인의 설정을 바꿀 수 있으며, 일반 유저는 본인에게만 적용됩니다.
+*   **Relative Coords**: Use `~` for relative positions (e.g., `/sky target set ~100 ~-50`).
 
 ---
 
 ## 👑 Admin Commands | 관리자용
 
-Advanced commands for server management and customization.
+Advanced commands for server management.
 서버 관리 및 커스터마이징을 위한 관리자 전용 명령어입니다.
 
 ### 🌙 Moon Customization (달 커스텀)
-Change the moon's appearance in real-time for players.
+Change the moon's appearance for specific players or the entire server.
 플레이어의 달 외형을 실시간으로 변경합니다.
 
 *   **`/sky moon color <target|all> <#hex>`**: Sets moon color. (색상 변경)
@@ -41,9 +43,8 @@ Change the moon's appearance in real-time for players.
 *   **`/sky addconst <player> <id>`**: Forces a constellation to appear for a player. (별자리 강제 적용)
 
 ### 📊 Benchmark & Debug (성능 측정)
-*   **`/sky benchmark stats`**: Displays real-time packet counts in the action bar. (실시간 패킷 통계)
-*   **`/sky benchmark stress`**: Starts a 5-minute heavy-load stress test. (5분 극한 스트레스 테스트)
-*   **`/sky benchmark findbiomes`**: Automatically finds biome pairs for testing. (벤치마크용 바이옴 탐색)
+*   **`/sky benchmark <stats|stress|findbiomes>`**: Advanced tools for performance monitoring.
+    *   시스템 부하 측정 및 실시간 패킷 통계 확인을 위한 도구입니다.
 
 ---
 
@@ -51,23 +52,25 @@ Change the moon's appearance in real-time for players.
 
 | Node | Default | Description |
 | :--- | :--- | :--- |
-| `sky.use` | `true` | Basic access to `/sky on/off/toggle`. (기본 사용 권한) |
-| `sky.home` | `true` | Allows seeing the Home-star (spawn point). (집 방향 별 노출 권한) |
-| `sky.target` | `op` | Allows using the Compass-star (GPS). (나침반 별 사용 권한) |
-| `sky.moon.custom` | `op` | Allows changing moon properties. (달 커스텀 권한) |
-| `sky.admin` | `op` | Full access to reload and benchmark tools. (시스템 관리 권한) |
-| `sky.constellation.*` | `op` | Permission to see all custom constellations. (모든 별자리 노출 권한) |
+| `nabi.sky.use` | `true` | Access to `/sky on/off/toggle`. (기본 사용 권한) |
+| `nabi.sky.menu` | `true` | Access to the GUI menu. (설정 메뉴 사용 권한) |
+| `nabi.sky.home` | `true` | Allows seeing the Home-star. (집 방향 별 노출 권한) |
+| `nabi.sky.shootingstar` | `true` | Allows seeing shooting stars. (별똥별 노출 권한) |
+| `nabi.sky.target` | `op` | Allows using the Compass-star. (나침반 별 사용 권한) |
+| `nabi.sky.moon.custom` | `op` | Allows changing moon properties. (달 커스텀 권한) |
+| `nabi.sky.admin` | `op` | Full access to reload and admin tools. (시스템 관리 권한) |
+| `nabi.sky.constellation.*` | `op` | Permission to see all constellations. (모든 별자리 노출 권한) |
 
 ---
 
 ## 💡 Examples | 사용 예시
 
-*   **Toggle background stars for yourself**:
-    `/sky toggle stars`
+*   **Open the settings menu**:
+    `/sky menu`
 *   **Change the moon to gold for everyone**:
     `/sky moon color all #FFD700`
-*   **Set a goal 500 blocks away for a friend**:
-    `/sky target set ~500 ~0 FriendName`
+*   **Toggle stars for a specific player (Admin)**:
+    `/sky toggle stars PlayerName`
 
 ---
 
