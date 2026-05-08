@@ -21,3 +21,6 @@ colors:
   DESERT: "#FFFACD"
   DEEP_DARK: "#2C2C54"
   DEFAULT: "#FFD580" # Used for unlisted biomes
+Colors use HEX codes (#RRGGBB).
+Changes are applied smoothly via real-time interpolation. (실시간 보간을 통해 부드럽게 변합니다.)
+[Back to Home](https://www.google.com/url?sa=E&q=Home)
