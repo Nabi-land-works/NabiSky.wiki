@@ -46,7 +46,7 @@ NabiSky ensures that your TPS remains 20.0, providing an immersive experience wi
 
 ## 🆘 Support | 기술 지원
 
-*   **Bug Reports & Features**: Please use the [Issues](https://github.com/Your-Account/Your-Repo/issues) tab for any inquiries.
+*   **Bug Reports & Features**: Please use the [Issues](https://github.com/Nabi-land-works/NabiSky/issues) tab for any inquiries.
     *   모든 버그 제보와 기능 제안은 깃허브 **Issues** 탭을 통해 관리됩니다. 
 *   **Wiki & Updates**: Check this wiki for the latest guides and documentation.
     *   최신 가이드와 업데이트 소식은 항상 이 위키에서 확인하실 수 있습니다.
