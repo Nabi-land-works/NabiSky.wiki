@@ -1,63 +1,56 @@
-# 🌌 Welcome to EidosCelestial Wiki
-### 에이도스 셀레스티얼 위키에 오신 것을 환영합니다!
+# 🌌 Welcome to NabiSky Wiki
+### 나비 스카이 위키에 오신 것을 환영합니다!
 
-**EidosCelestial** is a next-generation, high-performance night sky rendering engine for Minecraft servers. Fill your sky with living constellations and dynamic effects with **zero impact on server performance.**
+**NabiSky** is a high-performance, customizable celestial engine that brings a living universe to your Minecraft server. Designed to be invisible to your server's performance while providing breathtaking visuals.
 
-**EidosCelestial**은 마인크래프트 서버를 위한 차세대 고성능 밤하늘 렌더링 엔진입니다. 서버 성능에 **영향을 거의 주지 않으면서(Zero-lag)**, 살아 움직이는 별자리와 역동적인 밤하늘 효과를 경험해 보세요.
-
----
-
-## 🚀 Key Features | 핵심 기능
-
-### ⚡ Technical Excellence (기술적 정점)
-*   **Pure NMS Bundling**: Reduces network I/O overhead by over 95% using packet bundling.
-    *   순수 NMS 패킷 번들링 기술을 사용하여 네트워크 부하를 95% 이상 절감했습니다.
-*   **Zero-GC Architecture**: Efficient memory management with primitive-based calculations.
-    *   객체 재사용 및 Primitive 기반 연산으로 가비지 컬렉터 부하를 최소화했습니다.
-*   **Verified Performance**: Less than **0.1% CPU usage** even with 20+ players.
-    *   봇 20명 동접 테스트에서도 **0.1% 미만의 점유율**을 증명했습니다.
-
-### 🎨 Visual Aesthetics (시각적 감성)
-*   **Image-to-Constellation**: Project any PNG file directly onto the night sky.
-    *   PNG 이미지를 넣기만 하면 밤하늘에 별자리로 투영되는 혁신적인 기능을 제공합니다.
-*   **Dynamic Biome Sync**: Real-time sky color shifts based on the player's biome.
-    *   플레이어가 위치한 바이옴에 맞춰 밤하늘 색상이 실시간으로 부드럽게 변합니다.
-*   **Celestial Phases**: Fully synchronized moon phases and cinematic shooting stars.
-    *   시간에 따라 변화하는 8단계 달의 위상과 시네마틱한 별똥별 연출을 지원합니다.
+**NabiSky**는 서버 성능에 무리를 주지 않으면서, 아름답고 생동감 넘치는 우주를 만들어주는 고성능 천체 엔진입니다. 렉 걱정 없이 당신의 서버에 특별한 밤하늘을 수놓으세요.
 
 ---
 
-## 📖 Documentation Navigation | 문서 목차
+## ✨ Why NabiSky? | 왜 나비 스카이인가요?
+
+### 🚀 Extreme Optimization (최강의 최적화)
+*   **Next-Gen Packet Handling**: Unlike other plugins that spam individual data, NabiSky bundles everything into a single update. It’s significantly lighter on the network than traditional methods.
+    *   수백 개의 데이터를 따로 보내지 않고 하나로 묶어 처리하는 최신 기술을 적용했습니다. 기존 방식보다 네트워크 사용량이 훨씬 적고 가볍습니다.
+*   **Buttery Smooth Performance**: Less than **0.1% CPU usage** even during heavy movement tests.
+    *   봇 20명 동시 테스트에서도 **0.1% 미만의 점유율**을 기록했습니다. 대규모 서버에서도 렉 없이 부드럽게 작동합니다.
+
+### 🎨 Unique Visuals (독보적인 연출)
+*   **Image-to-Constellation**: Project your server logo or any artwork into the stars. Just add a PNG and a few settings in the config.
+    *   PNG 이미지를 넣고 간단한 설정만 해주면 서버 로고나 문양을 밤하늘 별자리로 띄울 수 있습니다.
+*   **Biome-Synced Star Colors**: Stars change their colors based on the player's biome. Desert stars glow warm, while icy stars feel cold.
+    *   플레이어가 위치한 바이옴에 맞춰 별들의 색상이 실시간으로 변합니다. 월드 분위기에 자연스럽게 녹아드는 디테일을 선사합니다.
+*   **Fully Custom Moon**: Create your own moon using resource packs. Go beyond vanilla icons and display high-quality custom moon textures.
+    *   리소스팩과 연동하여 폰트 이미지를 활용한 커스텀 달을 구현할 수 있습니다. 마인크래프트 기본 달을 넘어 당신만의 유니크한 달을 보여주세요.
+
+---
+
+## 📖 Documentation | 문서 목차
 
 | Category (분류) | Documentation Links (문서 링크) |
 | :--- | :--- |
-| **Getting Started** | 🟢 [Installation Guide (설치 가이드)](Installation) \| [Permissions (권한)](Permissions) |
-| **Configuration** | ⚙️ [Main Settings (기본 설정)](Configuration) \| [Biome Customization (바이옴 설정)](Biomes) |
-| **Features** | 🖼️ [Image Constellations (이미지 별자리)](Constellations) \| 🌙 [Moon & Stars (달과 별)](Celestial-Elements) |
-| **Commands** | 🎮 [User & Admin Commands (명령어)](Commands) |
-| **Developers** | 💻 [Developer API (개발자 API)](API) \| [PlaceholderAPI](Placeholders) |
+| **Getting Started** | 🟢 [Installation (설치)](Installation) \| [Permissions (권한)](Permissions) |
+| **Configuration** | ⚙️ [Main Config (기본 설정)](Configuration) \| [Star Colors (바이옴 색상)](Biomes) |
+| **Features** | 🖼️ [Making Constellations (별자리 제작)](Constellations) \| 🌙 [Custom Moon (커스텀 달)](Moon) |
+| **Commands** | 🎮 [Command List (명령어)](Commands) |
+| **Developers** | 💻 [API & Placeholders](API) |
 
 ---
 
-## 📊 Performance Proof | 성능 증명
+## 📊 Proven Stability | 검증된 안정성
 
-EidosCelestial is designed to be "invisible" to your server's resources.
-에이도스 셀레스티얼은 서버 자원을 거의 소모하지 않도록 설계되었습니다.
-
-> **[View Spark Profiler Report Screenshot]**
-> *(Please refer to our BuiltByBit page for the latest benchmarks)*
+NabiSky ensures that your TPS remains 20.0, providing an immersive experience without the cost of lag.
+나비 스카이는 20.0 TPS를 완벽하게 유지하며, 성능 저하 없는 몰입감을 보장합니다.
 
 ---
 
-## 🆘 Support & Community | 지원 및 커뮤니티
+## 🆘 Support | 기술 지원
 
-*   **Bug Reports**: Found a bug? Please report it via the [Issues](https://github.com/Your-Account/Your-Repo/issues) tab.
-    *   버그를 발견하셨나요? [이슈 트래커]를 통해 제보해 주세요.
-*   **Feature Requests**: We love new ideas! Share them in the Issues section.
-    *   새로운 아이디어가 있다면 언제든지 제안해 주세요.
-*   **Discord**: Join our Discord for real-time support and updates.
-    *   실시간 기술 지원 및 업데이트 소식은 디코드를 통해 확인하세요.
+*   **Bug Reports & Features**: Please use the [Issues](https://github.com/Your-Account/Your-Repo/issues) tab for any inquiries.
+    *   모든 버그 제보와 기능 제안은 깃허브 **Issues** 탭을 통해 관리됩니다. 
+*   **Wiki & Updates**: Check this wiki for the latest guides and documentation.
+    *   최신 가이드와 업데이트 소식은 항상 이 위키에서 확인하실 수 있습니다.
 
 ---
 
-[**Buy on BuiltByBit**] | [**Join Discord**] | [**Official Website**]
+[**Buy on BuiltByBit**] | [**Official GitHub**]
