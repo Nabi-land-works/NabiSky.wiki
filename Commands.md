@@ -48,13 +48,51 @@
 | 권한 노드 | 기본값 | 설명 |
 | :--- | :--- | :--- |
 | **`nabi.sky.use`** | `true` | 기본 명령어(on, off, toggle, menu) 사용 권한. |
-| **`nabi.sky.menu`** | `true` | 별자리 도감(/sky catalog) 이용 권한. |
+| **`nabi.sky.menu`** | `true` | 별 토글 메뉴(/sky menu) 이용 권한. |
 | **`nabi.sky.home`** | `true` | 자신의 리스폰 지점을 가리키는 '집 별' 노출 권한. |
 | **`nabi.sky.shootingstar`** | `true` | 밤하늘에서 별똥별을 볼 수 있는 권한. |
 | **`nabi.sky.target`** | `op` | 나침반 별(GPS) 기능 이용 및 설정 권한. |
 | **`nabi.sky.moon.custom`** | `op` | 다른 플레이어의 달 설정을 변경할 수 있는 권한. |
-| **`nabi.sky.constellation.*`** | `op` | 모든 커스텀 별자리를 볼 수 있는 마스터 권한. |
 | **`nabi.sky.admin`** | `op` | 리로드, 앵커 제어, 벤치마크 등 모든 권한 포함. |
+
+---
+
+### 🎮 Commands & Permissions (Pro 전용 섹션)
+
+이 내용은 명령어 위키 페이지 하단에 **"✨ Pro Edition Exclusive"**라는 이름으로 추가하시면 됩니다.
+
+---
+
+## ✨ Pro 에디션 전용 명령어 (Pro Exclusive)
+
+Pro 에디션에서만 사용할 수 있는 별자리 수집, 관리 및 랜드마크 관련 명령어입니다.
+
+### 🖼️ 성좌 도감 및 보상 (Collection)
+유저가 획득한 별자리를 관리하거나 어드민이 소환권을 지급할 때 사용합니다.
+
+| 명령어 | 인자(Arguments) | 권한 노드 | 설명 |
+| :--- | :--- | :--- | :--- |
+| `/sky catalog` | - | `nabi.sky.menu` | 자신의 별자리 도감을 엽니다. (장착 및 실시간 편집) |
+| `/sky give` | `<player> constellation <id>` | `nabi.sky.admin` | 특정 플레이어에게 별자리 소환권 아이템을 지급합니다. |
+
+### ⚓ 성좌 앵커/비콘 관리 (Anchor System)
+특정 좌표에 별자리를 고정하는 '랜드마크' 기능을 제어합니다.
+
+| 명령어 | 인자(Arguments) | 권한 노드 | 설명 |
+| :--- | :--- | :--- | :--- |
+| `/sky anchor create` | `<constId>` | `nabi.sky.admin` | 현재 위치에 해당 별자리를 고정하는 비콘을 생성합니다. |
+| `/sky anchor edit` | - | `nabi.sky.admin` | 가장 가까운 앵커의 범위와 위치를 수정하는 GUI를 엽니다. |
+| `/sky anchor remove` | - | `nabi.sky.admin` | 주변의 앵커를 영구 삭제합니다. |
+
+---
+
+## 🛡️ Pro 전용 권한 노드 (Pro Permissions)
+
+| 권한 노드 | 기본값 | 설명 |
+| :--- | :--- | :--- |
+| `nabi.sky.menu` | `true` | `/sky catalog` 메뉴 접근 및 개인 성좌 장착 권한. |
+| `nabi.sky.admin` | `op` | 앵커 생성, 편집, 삭제 및 소환권 지급 등 모든 관리 권한. |
+| `nabi.sky.constellation.*` | `op` | 서버에 등록된 모든 별자리를 도감에서 볼 수 있는 마스터 권한. |
 
 ---
 
