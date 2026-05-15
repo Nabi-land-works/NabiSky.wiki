@@ -42,9 +42,15 @@
 
 ---
 
-## 📖 문서 목차 (Documentation)
+## 📖 Documentation | 문서 목차
 
-*(여기에 목차 링크를 채워 넣어주세요)*
+| Category (분류) | Documentation Links (문서 링크) |
+| :--- | :--- |
+| **Getting Started** | 🟢 [Installation (설치)](Installation) \| [Permissions (권한)](Permissions) |
+| **Configuration** | ⚙️ [Main Config (기본 설정)](Configuration) \| [Star Colors (바이옴 색상)](Biomes) |
+| **Features** | 🖼️ [Making Constellations (별자리 제작)](Constellations) \| 🌙 [Custom Moon (커스텀 달)](Moon) |
+| **Commands** | 🎮 [Command List (명령어)](Commands) |
+| **Developers** | 💻 [API & Placeholders](API) |
 
 ---
 
