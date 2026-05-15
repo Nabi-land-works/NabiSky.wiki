@@ -33,7 +33,6 @@
 
 
 ### 리로드 (Management)
-*   **`/sky give constellation <player> <id>`**: 특정 플레이어에게 별자리 소환권을 지급합니다.
 *   **`/sky reload all`**: 모든 설정과 언어 파일을 다시 불러오고 하늘을 갱신합니다.
 *   **`/sky reload <player>`**: 특정 플레이어의 밤하늘만 강제로 재소환합니다.
 
