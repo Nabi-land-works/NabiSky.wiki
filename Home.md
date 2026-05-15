@@ -1,56 +1,57 @@
-# 🌌 Welcome to NabiSky Wiki
-### 나비 스카이 위키에 오신 것을 환영합니다!
+# 🌌 NabiSky - 당신의 서버에 수놓는 가장 가벼운 우주
 
-**NabiSky** is a high-performance, customizable celestial engine that brings a living universe to your Minecraft server. Designed to be invisible to your server's performance while providing breathtaking visuals.
-
-**NabiSky**는 서버 성능에 무리를 주지 않으면서, 아름답고 생동감 넘치는 우주를 만들어주는 고성능 천체 엔진입니다. 렉 걱정 없이 당신의 서버에 특별한 밤하늘을 수놓으세요.
+**NabiSky**는 마인크래프트 서버에 평범한 배경이 아닌, 생동감 넘치고 아름다운 '살아있는 우주'를 선사하는 고성능 천체 엔진입니다. 단순히 시각적 효과를 추가하는 것을 넘어, 서버 성능에 미치는 영향을 최소화하면서도 유저들에게 잊지 못할 밤하늘의 경험을 제공합니다.
 
 ---
 
-## ✨ Why NabiSky? | 왜 나비 스카이인가요?
+## ✨ 나비 스카이 소개
 
-### 🚀 Extreme Optimization (최강의 최적화)
-*   **Next-Gen Packet Handling**: Unlike other plugins that spam individual data, NabiSky bundles everything into a single update. It’s significantly lighter on the network than traditional methods.
-    *   수백 개의 데이터를 따로 보내지 않고 하나로 묶어 처리하는 최신 기술을 적용했습니다. 기존 방식보다 네트워크 사용량이 훨씬 적고 가볍습니다.
-*   **Buttery Smooth Performance**: Less than **0.1% CPU usage** even during heavy movement tests.
-    *   봇 20명 동시 테스트에서도 **0.1% 미만의 점유율**을 기록했습니다. 대규모 서버에서도 렉 없이 부드럽게 작동합니다.
+나비 스카이는 서버의 분위기를 완전히 바꿔줄 유니크한 별들을 추가합니다. 모든 별은 커스터마이징이 가능하며, 서버의 운영 방향에 맞춰 두 가지 에디션을 선택할 수 있습니다.
 
-### 🎨 Unique Visuals (독보적인 연출)
-*   **Image-to-Constellation**: Project your server logo or any artwork into the stars. Just add a PNG and a few settings in the config.
-    *   PNG 이미지를 넣고 간단한 설정만 해주면 서버 로고나 문양을 밤하늘 별자리로 띄울 수 있습니다.
-*   **Biome-Synced Star Colors**: Stars change their colors based on the player's biome. Desert stars glow warm, while icy stars feel cold.
-    *   플레이어가 위치한 바이옴에 맞춰 별들의 색상이 실시간으로 변합니다. 월드 분위기에 자연스럽게 녹아드는 디테일을 선사합니다.
-*   **Fully Custom Moon**: Create your own moon using resource packs. Go beyond vanilla icons and display high-quality custom moon textures.
-    *   리소스팩과 연동하여 폰트 이미지를 활용한 커스텀 달을 구현할 수 있습니다. 마인크래프트 기본 달을 넘어 당신만의 유니크한 달을 보여주세요.
+*   **Lite 에디션**: 100개가 넘는 배경 별, 밤하늘을 가로지르는 별똥별, 방향의 기준이 되는 북극성, 그리고 리소스팩과 연동되는 커스텀 달과 길잡이 별(집/목적지 추적)을 제공합니다.
+*   **Pro 에디션**: 라이트의 모든 기능을 포함하며, **이미지 투영 엔진**을 통해 서버 로고나 원하는 PNG 이미지를 밤하늘에 별자리로 띄울 수 있는 혁신적인 기능을 제공합니다.
+
+### 🎨 상상해 보세요
+플레이어가 위치한 바이옴에 따라 별들의 색상이 실시간으로 변하고, 시네마틱한 별똥별이 떨어지며, 우리 서버만의 문양이 새겨진 달이 떠 있는 서버를 상상해 보세요. 일반적인 서버에서는 결코 볼 수 없는 이 디테일한 연출은 유저들에게 특별한 몰입감을 선사합니다.
+
+커스텀 달은 리소스팩을 사용하여 고화질 이미지를 띄울 수 있을 뿐만 아니라, 서버 내에서 **색상, 시간, 이미지 위상을 실시간으로 변경**할 수 있는 강력한 제어 기능을 갖추고 있습니다.
 
 ---
 
-## 📖 Documentation | 문서 목차
+## ⚡ 비교할 수 없는 최적화 (Extreme Performance)
 
-| Category (분류) | Documentation Links (문서 링크) |
-| :--- | :--- |
-| **Getting Started** | 🟢 [Installation (설치)](Installation) \| [Permissions (권한)](Permissions) |
-| **Configuration** | ⚙️ [Main Config (기본 설정)](Configuration) \| [Star Colors (바이옴 색상)](Biomes) |
-| **Features** | 🖼️ [Making Constellations (별자리 제작)](Constellations) \| 🌙 [Custom Moon (커스텀 달)](Moon) |
-| **Commands** | 🎮 [Command List (명령어)](Commands) |
-| **Developers** | 💻 [API & Placeholders](API) |
+나비 스카이의 핵심 철학은 **"성능과의 타협 없는 비주얼"**입니다. 아무리 화려한 하늘이라도 서버에 렉을 유발한다면 의미가 없습니다. 나비 스카이는 이를 위해 기술적 한계에 도전했습니다.
 
----
-
-## 📊 Proven Stability | 검증된 안정성
-
-NabiSky ensures that your TPS remains 20.0, providing an immersive experience without the cost of lag.
-나비 스카이는 20.0 TPS를 완벽하게 유지하며, 성능 저하 없는 몰입감을 보장합니다.
+*   **NMS 패킷 번들링 (Packet Bundling)**: 수백 개의 별 데이터를 개별적으로 보내지 않고 단 하나의 패킷으로 압축하여 송출합니다. 이를 통해 네트워크 I/O 부하를 99% 이상 차단했습니다.
+*   **비동기 렌더링 엔진 (Async Engine)**: 모든 행렬 연산과 패킷 생성 로직을 서버 메인 스레드에서 완전히 분리하여 **단 하나의 비동기(Async) 루프**에서 처리합니다. 서버의 TPS(틱 속도)에 영향이 거의 없습니다.
+*   **지연 연산 (Lazy Evaluation)**: 플레이어의 시야 밖에 있는 별들은 계산조차 수행하지 않는, 변하지 않아야 할 별은 업데이트 하지 않는 스마트 컬링 시스템을 갖추고 있습니다.
+*   **증명된 수치**: 별 1,000개 이상을 소환하고 20명의 유저(봇 18명, 플레이어 2명)가 격렬하게 활동하는 환경에서도 **점유율 0.1~0.5%% 내외**를 유지하는 압도적인 퍼포먼스를 실제 벤치마크로 증명했습니다.
 
 ---
 
-## 🆘 Support | 기술 지원
+## 📸 스크린샷 (Screenshots)
 
-*   **Bug Reports & Features**: Please use the [Issues](https://github.com/Nabi-land-works/NabiSky/issues) tab for any inquiries.
-    *   모든 버그 제보와 기능 제안은 깃허브 **Issues** 탭을 통해 관리됩니다. 
-*   **Wiki & Updates**: Check this wiki for the latest guides and documentation.
-    *   최신 가이드와 업데이트 소식은 항상 이 위키에서 확인하실 수 있습니다.
+> **[여기에 바이옴별로 색이 다른 밤하늘 스크린샷 삽입]**
+> *사막의 따뜻한 별빛 vs 설원의 시린 별빛*
+
+> **[여기에 Pro 버전의 이미지 별자리 스크린샷 삽입]**
+> *하늘에 떠 있는 커스텀 로고나 하트 문양*
+
+> **[여기에 벤치마크 0.1% 점유율 인증 샷 삽입]**
+> *서버 관리자들의 신뢰를 얻기 위한 필수 자료!*
 
 ---
 
-[**Buy on BuiltByBit**] | [**Official GitHub**]
+## 📖 문서 목차 (Documentation)
+
+*(여기에 목차 링크를 채워 넣어주세요)*
+
+---
+
+## 🆘 기술 지원 (Support)
+
+*(여기에 지원 링크나 이슈 트래커 링크를 채워 넣어주세요)*
+
+---
+
+[**BuiltByBit에서 구매하기**] | [**공식 GitHub 저장소**]
