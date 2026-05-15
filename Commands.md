@@ -59,8 +59,6 @@
 
 ### 🎮 Commands & Permissions (Pro 전용 섹션)
 
-이 내용은 명령어 위키 페이지 하단에 **"✨ Pro Edition Exclusive"**라는 이름으로 추가하시면 됩니다.
-
 ---
 
 ## ✨ Pro 에디션 전용 명령어 (Pro Exclusive)
