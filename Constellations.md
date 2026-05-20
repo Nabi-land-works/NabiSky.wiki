@@ -1,51 +1,80 @@
-# 🖼️ Making Constellations | 별자리 제작 가이드
+---
 
-NabiSky allows you to project any PNG image into the night sky as a cluster of stars. 
-나비 스카이는 PNG 이미지를 분석하여 밤하늘에 별자리 형태로 투영할 수 있는 혁신적인 기능을 제공합니다.
+# 🖼️ 이미지 별자리 시스템 (NabiSky Pro)
+
+**"당신의 소중한 그림이 밤하늘의 찬란한 별이 됩니다."**
+
+밤하늘을 올려다보았을 때, 우리 서버만의 로고나 사랑하는 사람을 위한 하트, 혹은 전설 속의 문양이 별들로 그려져 있다면 어떨까요? **이미지 별자리 시스템**은 단순한 기능을 넘어 서버의 이야기를 하늘에 기록하는 낭만적인 엔진입니다. 16x16 사이즈의 작은 이미지가 밤하늘 전체를 수놓는 거대한 성좌로 변하는 마법을 직접 경험해 보세요.
 
 ---
 
-## 🚀 How to Create | 제작 방법
+### 📸 기능 미리보기 (Screenshots)
 
-### 1. Prepare your Image (이미지 준비)
-*   Create a PNG image with a **transparent background**.
-    *   **투명 배경**을 가진 PNG 이미지를 준비하세요.
-*   The star color in the sky will perfectly match the pixel colors in your image.
-    *   밤하늘에 나타나는 별의 색상은 이미지의 픽셀 색상과 완벽하게 일치합니다.
-*   Place the file in `/plugins/NabiSky/images/`. (e.g., `logo.png`)
-    *   파일을 `/plugins/NabiSky/images/` 폴더에 넣으세요.
-
-### 2. Register in config.yml (설정 등록)
-Add your constellation settings under the `constellations:` section.
-`config.yml`의 `constellations:` 섹션에 아래와 같이 설정을 추가하세요.
-
-```yaml
-constellations:
-  server_logo:        # 고유 ID
-    file: "logo"      # 파일명 (확장자 제외)
-    yaw: 45           # 수평 위치 (0~360)
-    pitch: 30         # 수직 높이 (-90~90)
-    roll: 0           # 회전 각도
-    scale: 3.0        # 크기 배율
-    jitter: 0.2       # 무작위 흐트러짐 (자연스러움 추가)
-    radius: 160       # 투영 거리
-    icon: "✦"         # 별 모양 문자
-    permission: ""    # 권한 (비워두면 모두에게 노출)
-```
-
-### 3. Reload (적용)
-Type `/sky reload all` to see your constellation in the sky!
-`/sky reload all`을 입력하면 밤하늘에 당신의 로고가 별자리로 나타납니다!
+| 16x16 정밀 성좌 투영 | 실시간 시각적 에디터 |
+| :---: | :---: |
+| ![이미지1: 실제 별자리 투영샷](URL_HERE) | ![이미지2: 에디터 조작 모습](URL_HERE) |
+|  *16x16 픽셀이 별이 된 모습입니다.* | *마우스로 직접 우주를 빚어보세요.* |
 
 ---
 
-## 💡 Pro Tips | 꿀팁
+## ✨ 나비 스카이만의 특별함
 
-*   **Resolution**: Small images (16x16에서 32x32) work best. High-resolution images will create too many star entities, which may affect client-side FPS.
-    *   이미지 크기는 16x16에서 32x32 정도가 적당합니다. 너무 고해상도 이미지는 너무 많은 별을 생성하여 유저의 프레임(FPS)을 낮출 수 있습니다.
-*   **Jitter**: Setting jitter to `0.1~0.3` makes the constellation look more like natural stars rather than a flat image.
-    *   Jitter 값을 `0.1~0.3` 정도로 주면 인위적인 이미지 느낌이 아니라 자연스러운 별 무리처럼 보입니다.
-*   **Permissions**: Give special constellations to VIPs using the `permission` field!
-    *   `permission` 필드를 활용해 후원자나 특정 등급 유저에게만 특별한 성좌를 보여줄 수 있습니다.
+### 🌌 16x16 픽셀 정밀 투영
+당신이 서버 폴더에 넣은 16x16 사이즈의 작은 그림은 나비 스카이 엔진을 통해 밤하늘의 좌표로 변환됩니다. 원본 이미지의 색감을 그대로 유지한 채, 수많은 별이 모여 하나의 거대한 작품을 완성합니다.
+
+### 👥 함께 나누는 낭만 (Social Sync)
+내가 장착한 별자리는 나만 보는 것이 아닙니다. 내 주변에 다가온 다른 플레이어들의 하늘에도 나의 별자리가 실시간으로 공유됩니다. 마을 광장에 모여 각자의 개성 넘치는 성좌를 서로에게 뽐내보세요.
+
+---
+
+## 📦 아이템 체계 (해금권 & 비콘)
+
+나비 스카이 Pro는 별자리의 가치를 보존하고 서버 운영에 깊이를 더하기 위해 두 가지 형태의 아이템을 제공합니다.
+
+### 📜 별자리 해금권 (Constellation Unlocker)
+*   **사용 방법**: 공중을 향해 **우클릭**하세요!
+*   **효과**: 플레이어의 개인 '성좌 도감'에 해당 별자리가 영구히 등록됩니다. 해금 후 `/sky catalog` 메뉴를 통해 언제든 자신의 밤하늘에 장착할 수 있습니다.
+
+### ⚓ 성좌 비콘 (Celestial Anchor)
+*   **사용 방법**: 원하는 장소 바닥에 **블록으로 배치**하세요!
+*   **효과**: 해당 좌표 위에 별자리가 고정되어 **랜드마크** 역할을 합니다. 
+*   **특징**: 비콘 주변의 모든 유저는 하늘에서 별자리가 서서히 피어오르는 연출을 감상할 수 있습니다. 
+*   **관리**: 설치된 비콘을 **우클릭**하면 설정된 별자리의 정보를 확인하거나 편집 모드에 진입할 수 있습니다.
+
+---
+
+## 🎮 직관적인 실시간 에디터 (Visual Editor)
+
+마우스와 휠만으로 하늘 위 별자리의 위치와 크기를 자유롭게 디자인하세요.
+
+1.  **진입**: 도감(`/sky catalog`)에서 별자리를 **우클릭**하거나, 바닥의 **비콘을 우클릭**하세요.
+2.  **위치 조정**: 당신의 **마우스 포인터(시선)**를 따라 별자리가 부드럽게 이동합니다.
+3.  **크기 조절**: 마우스 **휠**을 돌려 별자리 전체의 패턴 크기를 조절합니다.
+4.  **모드 전환 (F키)**: 왼손잡이 전환(F) 키를 눌러 조작 대상을 바꿉니다.
+    *   **전체 덩치**: 성좌 패턴의 넓이를 조절합니다.
+    *   **알갱이 크기**: 별 하나하나의 굵기를 조절합니다.
+    *   **자체 회전**: 별자리를 제자리에서 회전시킵니다.
+5.  **저장 및 취소**: **우클릭**으로 저장, **좌클릭**으로 취소합니다.
+
+---
+
+## 🎨 선택적 리소스팩 연동 (Optional)
+
+이미지 별자리 기능은 **리소스팩 없이도 완벽하게 작동**합니다! 하지만 더 깊은 몰입감을 원하는 운영자를 위해 전용 빌더 기능을 제공합니다.
+
+*   **자동 아이콘 생성**: 리소스팩 빌더를 활성화하면, 아이템 이름 옆에 해당 별자리의 **실제 모양이 담긴 아이콘**이 자동으로 표시됩니다. (도감 GUI 포함)
+*   **셰이더 지원**: 별들이 구름이나 먼 지형 뒤로 자연스럽게 숨겨지도록 만드는 코어 셰이더 기능을 선택적으로 적용할 수 있습니다.
+
+---
+
+## 🚀 빠른 시작 가이드
+
+1.  **이미지 준비**: 16x16 크기의 투명 배경 **PNG**를 준비합니다.
+2.  **파일 업로드**: `/plugins/NabiSky/assets/constellations/` 폴더에 이미지를 넣습니다.
+3.  **시스템 리로드**: `/sky reload all`을 입력하여 데이터를 동기화합니다.
+4.  **별 감상**: 이제 소환권을 사용하거나 비콘을 설치하여 당신만의 우주를 즐기세요!
+
+---
+[**홈으로 돌아가기**](Home) | [**명령어 및 권한**](Commands)
 
 ---
