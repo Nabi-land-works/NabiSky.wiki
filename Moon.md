@@ -1,62 +1,68 @@
-# 🌙 Custom Moon | 커스텀 달 설정 가이드
+# 🌙 커스텀 달 시스템 (Custom Moon)
 
-NabiSky goes beyond the default Minecraft moon. You can use **Resource Packs** to display high-quality custom moon textures with full control over scale, color, and opacity.
-나비 스카이는 기본 달을 넘어, **리소스팩**을 연동하여 고화질 커스텀 달을 구현할 수 있게 해줍니다. 크기, 색상, 투명도를 자유롭게 조절하세요.
+**"마인크래프트의 평범한 달을 넘어, 당신만의 위성을 창조하세요."**
 
----
-
-## 🎨 Resource Pack Integration | 리소스팩 연동
-
-To use a custom moon, you need to map images to font characters in your resource pack.
-커스텀 달을 사용하려면 리소스팩의 폰트 설정을 통해 특정 문자에 이미지를 매핑해야 합니다.
-
-1.  Add your moon textures to the resource pack as font icons.
-    *   달 이미지를 리소스팩의 폰트 아이콘으로 추가하세요.
-2.  Assign unicode values (e.g., `\ue001` to `\ue008` for 8 phases).
-    *   8단계 위상에 맞춰 유니코드 값을 할당하세요.
+나비 스카이는 마인크래프트의 기본 달을 완벽하게 대체하거나 보완할 수 있는 고해상도 달 렌더링 엔진을 제공합니다. 리소스팩과 연동하여 실시간으로 변화하는 아름다운 달의 모습을 감상하세요.
 
 ---
 
-## ⚙️ Configuration | 설정법
+### ✨ 주요 특징
 
-Update the `moon:` section in your `config.yml`.
-`config.yml`의 `moon:` 섹션을 수정하여 적용합니다.
+1.  **실시간 시간 동기화 (Time Sync)**:
+    마인크래프트 월드 시간(0~24000틱)과 완벽하게 동기화되어 궤도를 돕니다. 바닐라 달의 위치를 정확히 추적하면서도 더 부드러운 이동(Interpolation)을 보여줍니다.
+2.  **8단계 위상 변화 (8-Phase System)**:
+    초승달부터 보름달까지, 날짜에 따라 변하는 8단계의 달 이미지를 지원합니다.
+3.  **자유로운 커스터마이징**:
+    게임 내 명령어 하나로 달의 **색상, 크기, 투명도**를 실시간으로 조절할 수 있습니다. 붉은 핏빛 달이나 신비로운 반투명 달을 연출해 보세요.
+4.  **바닐라 달 제거 (Hide Vanilla Moon)**:
+    리소스팩 기능을 통해 기존의 투박한 바닐라 달을 보이지 않게 숨기고, 오직 나비 스카이의 고퀄리티 달만 띄울 수 있습니다.
 
+---
+
+### 🚀 설정 및 사용 방법
+
+#### 1. 이미지 준비
+*   8장의 달 위상 이미지(16x16 또는 그 이상)를 준비합니다.
+*   파일명은 반드시 `phase_0.png` (보름달) ~ `phase_7.png` 순서로 맞춰주세요.
+*   경로: `/plugins/NabiSky/assets/moon/` 폴더에 넣습니다.
+
+#### 2. 리소스팩 빌드 및 적용
+*   `/sky reload all`을 입력하면 엔진이 이미지를 분석하고 `nabi.json` 폰트 설정을 자동으로 생성합니다.
+*   `/export` 폴더에 생성된 리소스팩을 서버에 적용하면 준비 완료!
+
+#### 3. 세부 설정 (`config.yml`)
 ```yaml
 moon:
   enabled: true
-  color: "#FFFFFF"          # 기본 색상
-  scale: 100.0              # 달의 크기
-  radius-multiplier: 2.0    # 궤도 거리 배율 (멀어질수록 작게 보임)
-  phases:                   # 8단계 위상 문자 (리소스팩 유니코드)
-    - "\ue001" # Full Moon (보름달)
-    - "\ue002"
-    - "\ue003"
-    - "\ue004" # New Moon (그믐달)
-    - "\ue005"
-    - "\ue006"
-    - "\ue007"
-    - "\ue008"
+  hide-vanilla-moon: true  # 바닐라 달 숨기기 (권장)
+  color: "#FFFFFF"         # 기본 달 색상
+  scale: 100.0             # 달의 크기
+  radius-multiplier: 2.0   # 달의 궤도 거리 (멀어질수록 원근감 상승)
 ```
 
 ---
 
-## 🎮 Real-time Control | 실시간 제어
+### 🎮 관리자 명령어 (Admin Commands)
 
-You can change the moon's appearance for specific players or everyone instantly via commands or API.
-명령어나 API를 통해 특정 유저나 전체 유저의 달 외형을 즉시 바꿀 수 있습니다.
+달의 외형을 실시간으로 테스트하거나 이벤트에 활용하세요.
 
-*   **Commands**:
-    *   `/sky moon color all #FFD700` (Make the moon golden for everyone)
-    *   `/sky moon opacity <player> 128` (Make the moon semi-transparent)
-    *   `/sky moon scale <player> 150` (Make the moon giant)
-
-*   **Visual Benefits**:
-    *   **Transparency**: Lowering the opacity makes the moon look like a ghostly, mystical celestial body.
-        *   투명도를 낮추면 신비롭고 몽환적인 달을 연출할 수 있습니다.
-    *   **Perfect Sync**: The custom moon rotates and changes phases exactly in sync with Minecraft's world time.
-        *   커스텀 달은 마인크래프트 월드 시간과 완벽하게 동기화되어 회전하고 위상이 변합니다.
+*   `/sky moon color <player|all> #FF0000` : 달을 붉은색으로 변경
+*   `/sky moon scale <player|all> 150` : 달의 크기를 1.5배 확장
+*   `/sky moon opacity <player|all> 128` : 달을 반투명하게 설정
 
 ---
 
-[**Back to Home**](Home) | [**View Commands**](Commands)
+### 📸 연출 예시
+
+> **[ 여기에 일반 달 vs 나비 스카이 커스텀 달 비교샷 ]**
+> **[ 여기에 투명도를 조절한 몽환적인 달 스크린샷 ]**
+
+---
+
+### 💡 운영자 팁
+달 이미지를 준비할 때 **배경이 투명한 PNG**를 사용하면 별들과 자연스럽게 겹쳐 보여 훨씬 아름답습니다. 나비 스카이의 **NMS 번들링 기술** 덕분에 달이 움직이는 동안에도 서버 부하는 거의 발생하지 않습니다. 
+
+---
+[**홈으로 돌아가기**](Home) | [**이미지 별자리 가이드**](Constellations)
+
+---
