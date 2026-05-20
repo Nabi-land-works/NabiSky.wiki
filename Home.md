@@ -46,7 +46,7 @@
 
 | Category (분류) | Documentation Links (문서 링크) |
 | :--- | :--- |
-| **Getting Started** | 🟢 [Installation (설치)](Installation) \| [Permissions (권한)](Permissions) |
+| **Getting Started** | 🟢 [Installation (설치)](1.Installation) \| [Permissions (권한)](Permissions) |
 | **Configuration** | ⚙️ [Main Config (기본 설정)](Configuration) \| [Star Colors (바이옴 색상)](Biomes) |
 | **Features** | 🖼️ [Making Constellations (별자리 제작)](Constellations) \| 🌙 [Custom Moon (커스텀 달)](Moon) |
 | **Commands** | 🎮 [Command List (명령어)](Commands) |
