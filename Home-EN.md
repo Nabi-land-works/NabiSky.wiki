@@ -50,7 +50,7 @@ NabiSky’s core philosophy is visuals without sacrificing performance. A stunni
 | :--- | :--- |
 | **Getting Started** | 🟢 [Installation](1.Installation-EN) | [Permissions](Permissions-EN) |
 | **Configuration** | ⚙️ [Main Config](2.Configuration-EN) | [Star Colors](Biomes) |
-| **Features** | 🖼️ [Making Constellations](5.Constellations-EN) | 🌙 [Custom Moon](4.Moon-EN) |
+| **Features** | 🖼️ [Making Constellations](5.Constellations-(Pro)-EN) | 🌙 [Custom Moon](4.Moon-EN) |
 | **Commands** | 🎮 [Command List](3.Commands-EN) |
 
 ---
