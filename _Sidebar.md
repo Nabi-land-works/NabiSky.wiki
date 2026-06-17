@@ -10,6 +10,9 @@
 * [1. Installation](1.Installation-EN)
 * [2. Configuration](2.Configuration-EN)
 * [3. Commands](3.Commands-EN)
+* [4. Moon](4.Moon-KR)
+* [5. Constellations-(Pro)](5.Constellations-(Pro)-EN)
+* [6. Permissions](Permissions-EN)
 * [Pro Edition](Pro-Edition-EN)
 
 ---
