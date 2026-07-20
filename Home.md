@@ -40,12 +40,19 @@ NabiSky는 마인크래프트 서버에 평범한 배경이 아닌, 아름답고
 >*차가운 바다의 별빛*
 
 
-> 
+<img width="854" height="480" alt="2026-07-20_18 43 48" src="https://github.com/user-attachments/assets/229b7d69-6b86-4d39-b2c7-de03dca78261" />
+
+>*보라색 하늘과 커스텀 달*
+
+
 <img width="854" height="480" alt="2026-06-06_00 45 13" src="https://github.com/user-attachments/assets/d8683dd6-22a6-4c14-884d-7ba40d074885" />
+
+> *하늘의 별자리 (Pro 버전에서만 지원)*
+
 
 https://github.com/user-attachments/assets/44703bee-e3a9-4d4e-9011-416c8ec4067a
 
-> *하늘에 떠 있는, 마우스로 배치가 가능한 사과 별자리 (Pro 버전에서만 지원)*
+> *마우스로 배치가 가능한 사과 별자리 (Pro 버전에서만 지원)*
 
 
 ---
