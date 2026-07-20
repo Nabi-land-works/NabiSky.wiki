@@ -9,6 +9,7 @@
 <img width="854" height="480" alt="2026-07-20_18 43 48" src="https://github.com/user-attachments/assets/3018ad13-821c-48e1-be2a-e4c5f122725c" />
 
 커스텀 달과 별자리, 그리고 보라색 하늘 아래에서. 
+
 ---
 
 ### ⚠️ 사용 전 주의사항 (중요!)
