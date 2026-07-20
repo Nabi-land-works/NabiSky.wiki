@@ -22,7 +22,7 @@
 * [1. 설치 가이드](1.Installation-KR)
 * [2. 설정 가이드](2.Configuration-KR)
 * [3. 명령어 및 권한](3.Commands-KR)
-* [4. 달 설정](4.Custom-Sun-&-Moon-KR)
+* [4. 커스텀 태양과 달 설정](4.Custom-Sun-&-Moon-KR)
 * [5. 별자리 설정](5.Constellations-(Pro)-KR)
 * [6. 권한](Permissions-KR)
 * [Pro 전용 기능](Pro-Edition-KR)
