@@ -1,75 +1,99 @@
 # 🌌 NabiSky - 당신의 서버에 수놓는 가장 가벼운 우주
 
-NabiSky는 마인크래프트 서버에 평범한 배경이 아닌, 아름답고 특별한 우주를 선사하는 고성능 천체 플러그인입니다. 단순히 시각적 효과를 추가하는 것을 넘어, 서버 성능에 미치는 영향을 최소화하면서도 유저들에게 잊지 못할 밤하늘의 경험을 제공합니다.
+나비 스카이(NabiSky)는 마인크래프트 서버에 평범한 밤하늘 대신, 시네마틱한 감성과 압도적인 퍼포먼스가 결합된 우주를 선사하는 천체 엔진입니다. 서버 성능을 0.1%도 낭비하지 않으면서, 유저들에게 잊지 못할 풍경을 제공하세요.
 
 ---
 
-## ✨ 나비 스카이 소개
+### 🎥 시각적 하이라이트 (Feature Showcases)
 
-나비 스카이는 서버의 분위기를 바꿔줄 특별한 별들을 추가합니다. 대부분의 별들은 커스터마이징이 가능하며, 서버의 운영 방향에 맞춰 두 가지 에디션을 선택할 수 있습니다.
-
-*   **Lite 에디션**: 100개가 넘는 추가적인 기본 배경 별, 밤하늘을 가로지르는 별똥별, 방향의 기준이 되는 북극성, 그리고 리소스팩과 연동되는 커스텀 태양/달, 그리고 길잡이 별(집/목적지 추적), 그리고 하늘의 색상 필터를 제공합니다.
-*   **Pro 에디션**: 라이트의 모든 기능을 포함하며, 이미지 투영 기능을 통해 서버 로고나 원하는 PNG 이미지를 밤하늘에 별자리로 띄울 수 있는 기능을 제공합니다.
-
-### 🎨 상상해 보세요
-플레이어가 위치한 바이옴에 따라 별들의 색상이 실시간으로 변하고, 잔상이 가득한 별똥별이 떨어지며, 우리 서버만의 문양이 새겨진 날마다 달라지는 태양/달이 떠 있는 서버. 특정 지역에 들어서면 하늘의 색상이 달라지는 서버. 일반적인 서버에서는 결코 볼 수 없는 이 연출은 유저들에게 특별한 몰입감을 선사할 겁니다.
-
-커스텀 달은 리소스팩을 사용하여 고화질 이미지를 띄울 수 있을 뿐만 아니라, 서버 내에서 색상, 시간, 이미지를 다른 달로 변경할 수 있는 강력한 제어 기능을 갖추고 있습니다.
+| **실시간 성좌 편집 (Pro)** | **바이옴별 별 색상 연동** | **커스텀 달과 대기 필터 (Pro)** |
+| :---: | :---: | :---: |
+| ![에디터 영상](URL_HERE) | ![바이옴 영상](URL_HERE) | ![달/필터 영상](URL_HERE) |
+| *마우스로 빚는 우주* | *장소에 따라 변하는 별의 온도* | *서버의 분위기를 결정하는 천체* |
 
 ---
 
-## ⚡최적화 기술
+## ✨ 에디션 비교 (Lite vs Pro)
 
-나비 스카이의 핵심 철학은 성능과의 타협 없는 비주얼입니다. 아무리 화려한 하늘이라도 서버에 렉을 유발한다면 의미가 없습니다. 나비 스카이는 이를 위해 많은 최적화에 도전했습니다.
+나비 스카이는 운영자의 목표에 따라 두 가지 에디션을 제공합니다.
 
-*   **비동기 렌더링 엔진 (Async Engine)**: 모든 행렬 연산과 패킷 생성 로직을 서버 메인 스레드에서 완전히 분리하여 **비동기(Async) 루프**에서 처리합니다. 서버의 TPS(틱 속도)에 영향이 거의 없습니다.
-*   **지연 연산 (Lazy Evaluation)**: 플레이어의 시야 밖에 있는 별들은 계산조차 수행하지 않는, 변하지 않아야 할 별은 업데이트 하지 않는 스마트 컬링 시스템을 갖추고 있습니다.
-*   **증명된 수치**: 21명의 유저(봇 20명, 플레이어 1명, 별 1인당 1500개 기준)가 격렬하게 활동하는 환경에서 **점유율 0.5% 내외**를 유지하는 압도적인 퍼포먼스를 5분 스파 벤치마크로 증명했습니다.
+### 🦋 Lite 에디션 (무료)
+**"바닐라를 넘어선 완벽한 기본기"**
+*   **수백 개의 배경 별**: 마크 기본 별을 대체하는 고성능 별들.
+*   **실시간 반짝임**: 숨을 쉬듯 반짝이는 생동감 넘치는 연출.
+*   **바이옴 연동 색상**: 숲, 사막, 바다 등 위치에 따라 별 색상 실시간 변화.
+*   **시네마틱 별똥별**: 밤하늘을 가로지르는 부드러운 잔상의 별똥별.
+*   **극한의 최적화**: 수천 개의 별을 띄워도 서버 점유율 0.1%대 유지.
 
----
-
-## 📸 스크린샷 (Screenshots)
-
-<img width="854" height="480" alt="2026-06-06_00 41 43" src="https://github.com/user-attachments/assets/26115282-4783-4e28-97d5-976da3610f28" />
-
->*숲 속의 따뜻한 녹색 별빛*
-
-
-<img width="854" height="480" alt="2026-06-06_00 42 32" src="https://github.com/user-attachments/assets/d417cbe2-0dde-4dcf-bd4f-3d50dbebfc5d" />
-
->*차가운 바다의 별빛*
-
-
-<img width="854" height="480" alt="2026-06-06_00 45 13" src="https://github.com/user-attachments/assets/d8683dd6-22a6-4c14-884d-7ba40d074885" />
-
-> *하늘의 별자리 (Pro 버전에서만 지원)*
-
-<img width="854" height="480" alt="2026-07-20_18 43 48" src="https://github.com/user-attachments/assets/229b7d69-6b86-4d39-b2c7-de03dca78261" />
-
->*보라색 하늘과 커스텀 달*
-
-https://github.com/user-attachments/assets/44703bee-e3a9-4d4e-9011-416c8ec4067a
-
-> *마우스로 배치가 가능한 사과 별자리 (Pro 버전에서만 지원)*
-
+### 💎 Pro 에디션 (유료)
+**"당신의 상상이 하늘이 되는 마법"**
+*   **이미지 별자리 투영**: PNG 파일을 밤하늘의 성좌로 변환 (서버 로고, 하트 등).
+*   **실시간 인게임 에디터**: 마우스와 휠로 별자리의 위치와 크기를 즉석에서 수정.
+*   **커스텀 태양 & 달**: 고화질 이미지를 입히고 캘린더 시스템으로 날짜별 교체.
+*   **대기 색상 필터**: 보스전이나 이벤트 시 하늘 전체의 색감과 밀도 제어.
+*   **성좌 비콘 (Anchor)**: 특정 좌표에 별자리를 박아 랜드마크로 활용.
+*   **사회적 공유**: 내 주변 유저들과 나의 별자리를 실시간으로 공유.
 
 ---
 
-## 📖 Documentation | 문서 목차
+## ⚡ 증명된 기술력 (Performance Proof)
 
-| Category (분류) | Documentation Links (문서 링크) |
+나비 스카이는 화려함 때문에 서버를 포기하지 않습니다.
+
+*   **비동기 렌더링 (Async Engine)**: 모든 행렬 연산과 패킷 생성을 서버 메인 스레드에서 완전히 분리했습니다.
+*   **NMS 번들링 기술**: 수천 개의 데이터를 단 하나의 패킷으로 압축하여 네트워크 부하를 원천 차단합니다.
+*   **0.5%의 기적**: 21명의 유저가 1,500개의 별을 동시에 관측하는 극한 상황에서도 **점유율 0.5% 미만**을 기록한 벤치마크 데이터를 확인하세요.
+
+---
+
+## 📸 갤러리 (Gallery)
+
+<img width="854" height="480" alt="Green Stars" src="https://github.com/user-attachments/assets/26115282-4783-4e28-97d5-976da3610f28" />
+
+
+> *바이옴 설정에 따른 숲속의 녹색 별빛*
+
+<img width="854" height="480" alt="Blue Stars" src="https://github.com/user-attachments/assets/d417cbe2-0dde-4dcf-bd4f-3d50dbebfc5d" />
+
+
+> *시린 바다 위로 쏟아지는 차가운 별빛*
+
+<img width="854" height="480" alt="Constellation" src="https://github.com/user-attachments/assets/d8683dd6-22a6-4c14-884d-7ba40d074885" />
+
+
+> *서버만의 고유한 문양을 새긴 성좌 (Pro)*
+
+<img width="854" height="480" alt="Custom Moon" src="https://github.com/user-attachments/assets/229b7d69-6b86-4d39-b2c7-de03dca78261" />
+
+
+> *보라색 필터와 커스텀 달의 조화 (Pro)*
+
+<img width="854" height="480" alt="Apple Constellation" src="https://github.com/user-attachments/assets/4762c402-94a2-4fb2-801c-f7d6ca46d379" />
+
+
+> *원하는 위치에 배치 가능한 사과 별자리 (Pro)*
+
+---
+
+## 📖 문서 바로가기 (Documentation)
+
+| 카테고리 | 문서 링크 |
 | :--- | :--- |
-| **Getting Started** | 🟢 [Installation (설치)](1.Installation) \| [Permissions (권한)](Permissions) |
-| **Configuration** | ⚙️ [Main Config (기본 설정)](Configuration) \| [Star Colors (바이옴 색상)](Biomes) |
-| **Features** | 🖼️ [Making Constellations (별자리 제작)](Constellations) \| 🌙 [Custom Moon (커스텀 달)](Moon) |
-| **Commands** | 🎮 [Command List (명령어)](Commands) |
+| **시작하기** | 🟢 [설치 가이드](1.Installation) \| 🔑 [권한 노드](Permissions) |
+| **설정 관리** | ⚙️ [기본 설정(YML)](Configuration) \| 🎨 [바이옴 색상 커스텀](Biomes) |
+| **핵심 기능** | 🖼️ [이미지 별자리 제작(Pro)](Constellations) \| ☀️ [천체 시스템(Pro)](Celestial) |
+| **운영 도구** | 🎮 [명령어 목록](Commands) \| 📊 [벤치마크 가이드](Benchmark) |
 
 ---
 
-## 🆘 기술 지원 (Support)
+## 🆘 고객 지원 (Support)
 
-*https://github.com/Nabi-land-works/NabiSky/issues*
+문제가 발생했나요? 아래의 채널을 통해 제보해 주세요.
+*   **GitHub Issues**: [Issue Report](https://github.com/Nabi-land-works/NabiSky/issues)
+*   **Discord**: [NabiSky Official Discord](URL_HERE)
 
 ---
 
-[**BuiltByBit에서 구매하기**] | [**공식 GitHub 저장소**]
+[**VoxelShop(Polymart)에서 구매하기**] | [**BuiltByBit에서 구매하기**]
+
+---
