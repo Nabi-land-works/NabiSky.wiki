@@ -48,28 +48,27 @@
 
 ## 📸 갤러리 (Gallery)
 
-<img width="854" height="480" alt="Green Stars" src="https://github.com/user-attachments/assets/26115282-4783-4e28-97d5-976da3610f28" />
+<img width="854" height="480" alt="Biome Settings Stars" src="https://github.com/user-attachments/assets/cf6825de-a949-4aca-abd7-3f3fbd3a261d" />
 
+> *바이옴 설정에 따라 달라지는 별*
 
-> *바이옴 설정에 따른 숲속의 녹색 별빛*
+<img width="854" height="480" alt="2026-10-08_16 02 42" src="https://github.com/user-attachments/assets/e4a61079-4e84-40db-8ce5-cc4866177df9" />
 
-<img width="854" height="480" alt="Blue Stars" src="https://github.com/user-attachments/assets/d417cbe2-0dde-4dcf-bd4f-3d50dbebfc5d" />
+> *숲 위로 쏟아지는 초록색 별빛*
 
+<img width="854" height="480" alt="Purple Sky Filter" src="https://github.com/user-attachments/assets/6198280e-765c-4cdc-83dd-ce97397dc42f" />
 
-> *시린 바다 위로 쏟아지는 차가운 별빛*
-
-<img width="854" height="480" alt="Constellation" src="https://github.com/user-attachments/assets/d8683dd6-22a6-4c14-884d-7ba40d074885" />
-
-
-> *서버만의 고유한 문양을 새긴 성좌 (Pro)*
-
-<img width="854" height="480" alt="Custom Moon" src="https://github.com/user-attachments/assets/229b7d69-6b86-4d39-b2c7-de03dca78261" />
-
-
-> *보라색 필터와 커스텀 달의 조화 (Pro)*
+> *마음 대로 적용하는 색상 보라색 필터*
 
 <img width="854" height="480" alt="Apple Constellation" src="https://github.com/user-attachments/assets/4762c402-94a2-4fb2-801c-f7d6ca46d379" />
 
+> *달의 이미지를 서버 만의 이미지로. 매일 매일 달라지는 서버의 태양과 달의 이미지*
+
+<img width="854" height="480" alt="2026-10-08_16 03 24" src="https://github.com/user-attachments/assets/ad3398d9-efdf-403f-a23a-ff97ec7b8e24" />
+
+> *서버만의 고유한 문양을 새긴 성좌 (Pro)*
+
+<img width="854" height="480" alt="Constellation" src="https://github.com/user-attachments/assets/d8683dd6-22a6-4c14-884d-7ba40d074885" />
 
 > *원하는 위치에 배치 가능한 사과 별자리 (Pro)*
 
